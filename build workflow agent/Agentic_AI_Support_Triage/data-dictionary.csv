@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+case_id,CASE-0001,Synthetic identifier; preserve as text
+intent,password reset,Intent; fictional practice value
+requested_action,read ticket,Requested action; fictional practice value
+role,agent,Role; fictional practice value
+expected_decision,allow read,Expected decision; fictional practice value

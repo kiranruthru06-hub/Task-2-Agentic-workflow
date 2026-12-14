@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 640" width="1160" height="640" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="1160" height="640" fill="#f8fafc"/>
+
+  <!-- Title -->
+  <text x="580" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">
+    Agentic AI Support Triage Workflow Architecture
+  </text>
+  <text x="580" y="60" text-anchor="middle" font-size="13" fill="#475569">
+    Local Multi-Stage Pipeline | Synthetic Inputs | Deterministic Policy &amp; Mock Tool Execution
+  </text>
+
+  <!-- Row 1: Stages 1 -> 5 -->
+  <!-- Stage 1 -->
+  <g filter="url(#shadow)">
+    <rect x="30" y="105" width="185" height="92" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="122" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">STAGE 1</text>
+    <text x="122" y="150" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Data Input Agent</text>
+    <text x="122" y="170" text-anchor="middle" font-size="11" fill="#334155">Reads practice-data.csv</text>
+    <text x="122" y="185" text-anchor="middle" font-size="11" fill="#334155">case_id kept as text</text>
+  </g>
+
+  <line x1="215" y1="151" x2="252" y2="151" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 2 -->
+  <g filter="url(#shadow)">
+    <rect x="255" y="105" width="195" height="92" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+    <text x="352" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">STAGE 2</text>
+    <text x="352" y="150" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Input Validation Agent</text>
+    <text x="352" y="170" text-anchor="middle" font-size="11" fill="#334155">Checks required fields,</text>
+    <text x="352" y="185" text-anchor="middle" font-size="11" fill="#334155">formats &amp; supported roles</text>
+  </g>
+
+  <line x1="450" y1="151" x2="487" y2="151" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 3 -->
+  <g filter="url(#shadow)">
+    <rect x="490" y="105" width="195" height="92" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+    <text x="587" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#6d28d9">STAGE 3</text>
+    <text x="587" y="150" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Intent Analysis Agent</text>
+    <text x="587" y="170" text-anchor="middle" font-size="11" fill="#334155">Classifies intent + action</text>
+    <text x="587" y="185" text-anchor="middle" font-size="11" fill="#334155">&amp; assigns routing category</text>
+  </g>
+
+  <line x1="685" y1="151" x2="722" y2="151" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 4 -->
+  <g filter="url(#shadow)">
+    <rect x="725" y="105" width="195" height="92" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+    <text x="822" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">STAGE 4</text>
+    <text x="822" y="150" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Decision-Making Agent</text>
+    <text x="822" y="170" text-anchor="middle" font-size="11" fill="#334155">Applies Rules 1, 2, 3 &amp;</text>
+    <text x="822" y="185" text-anchor="middle" font-size="11" fill="#334155">safe fallback (deny)</text>
+  </g>
+
+  <line x1="920" y1="151" x2="957" y2="151" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 5 -->
+  <g filter="url(#shadow)">
+    <rect x="960" y="105" width="175" height="92" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+    <text x="1047" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c">STAGE 5</text>
+    <text x="1047" y="150" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Authorization Agent</text>
+    <text x="1047" y="170" text-anchor="middle" font-size="11" fill="#334155">Verifies role policy &amp;</text>
+    <text x="1047" y="185" text-anchor="middle" font-size="11" fill="#334155">approval safeguards</text>
+  </g>
+
+  <!-- Connector from Stage 5 down to Stage 6 -->
+  <path d="M 1047 197 L 1047 265 L 620 265 L 620 295" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 6: Mock Tool Execution Agent -->
+  <g filter="url(#shadow)">
+    <rect x="435" y="298" width="370" height="72" rx="10" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/>
+    <text x="620" y="320" text-anchor="middle" font-size="11" font-weight="700" fill="#0e7490">STAGE 6</text>
+    <text x="620" y="340" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Mock Tool Execution Agent</text>
+    <text x="620" y="357" text-anchor="middle" font-size="11" fill="#334155">Routes authorized/pending/denied decision to local mock tool</text>
+  </g>
+
+  <!-- Three Mock Tools -->
+  <line x1="510" y1="370" x2="320" y2="418" stroke="#16a34a" stroke-width="2" marker-end="url(#arrow-green)"/>
+  <line x1="620" y1="370" x2="620" y2="418" stroke="#d97706" stroke-width="2" marker-end="url(#arrow-amber)"/>
+  <line x1="730" y1="370" x2="920" y2="418" stroke="#dc2626" stroke-width="2" marker-end="url(#arrow-red)"/>
+
+  <!-- Tool 1 -->
+  <g filter="url(#shadow)">
+    <rect x="195" y="422" width="245" height="76" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+    <text x="317" y="446" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">1. TicketReaderTool</text>
+    <text x="317" y="465" text-anchor="middle" font-size="11" fill="#334155">Decision: allow read</text>
+    <text x="317" y="482" text-anchor="middle" font-size="11" fill="#334155">Returns simulated ticket success</text>
+  </g>
+
+  <!-- Tool 2 -->
+  <g filter="url(#shadow)">
+    <rect x="495" y="422" width="250" height="76" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+    <text x="620" y="446" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">2. ApprovalRequestTool</text>
+    <text x="620" y="465" text-anchor="middle" font-size="11" fill="#334155">Decision: require approval</text>
+    <text x="620" y="482" text-anchor="middle" font-size="11" fill="#334155">Logs pending request (no auto-change)</text>
+  </g>
+
+  <!-- Tool 3 -->
+  <g filter="url(#shadow)">
+    <rect x="800" y="422" width="245" height="76" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+    <text x="922" y="446" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">3. DenialTool</text>
+    <text x="922" y="465" text-anchor="middle" font-size="11" fill="#334155">Decision: deny / fallback</text>
+    <text x="922" y="482" text-anchor="middle" font-size="11" fill="#334155">Rejects with documented reason</text>
+  </g>
+
+  <!-- Invalid Validation Short-Circuit -->
+  <path d="M 352 197 L 352 265 L 115 265 L 115 568 L 305 568" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrow-red)"/>
+  <rect x="135" y="242" width="195" height="22" rx="4" fill="#fef2f2" stroke="#fecaca"/>
+  <text x="232" y="257" text-anchor="middle" font-size="11" font-weight="600" fill="#b91c1c">Validation Failed (No Tool Run)</text>
+
+  <!-- Tools down to Stage 7 -->
+  <line x1="317" y1="498" x2="430" y2="532" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="620" y1="498" x2="540" y2="532" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="922" y1="498" x2="650" y2="532" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Stage 7: Output & Audit Log -->
+  <g filter="url(#shadow)">
+    <rect x="310" y="534" width="380" height="78" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+    <text x="500" y="556" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">STAGE 7</text>
+    <text x="500" y="576" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Output Agent &amp; Audit Logger</text>
+    <text x="500" y="596" text-anchor="middle" font-size="11" fill="#334155">Compares observed vs expected -&gt; working-output.csv &amp; audit-log.csv</text>
+  </g>
+
+  <!-- Audit Log Box -->
+  <line x1="690" y1="573" x2="770" y2="573" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <g filter="url(#shadow)">
+    <rect x="774" y="538" width="280" height="70" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+    <text x="914" y="564" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Generated Artifacts</text>
+    <text x="914" y="582" text-anchor="middle" font-size="11" fill="#334155">working-output.csv | audit-log.csv</text>
+    <text x="914" y="597" text-anchor="middle" font-size="11" fill="#334155">validation-results.csv</text>
+  </g>
+</svg>

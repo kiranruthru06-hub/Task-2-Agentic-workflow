@@ -1,0 +1,169 @@
+timestamp,run_id,case_id,stage,agent_name,status,decision,details
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0001,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #1 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0001,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0001,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Account Access / Password Support', category='self_service_read', risk='low'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0001,Stage 4: Decision Making,DecisionMakingAgent,decided,allow read,RULE-001: Matched Rule 1: password reset + read ticket -> allow read.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0001,Stage 5: Authorization,AuthorizationAgent,authorized,allow read,POLICY-READ-ALLOW: Role 'agent' is authorized for non-destructive ticket read.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0001,Stage 6: Mock Tool Execution,MockToolExecutionAgent,executed_success,allow read,TicketReaderTool: Mock ticket details retrieved for CASE-0001. No real account or external system accessed.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0001,Stage 7: Output Generation,OutputAgent,completed,allow read,"expected='allow read', observed='allow read', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0002,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #2 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0002,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0002,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Billing / Subscription Modification', category='sensitive_change_approval', risk='medium'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0002,Stage 4: Decision Making,DecisionMakingAgent,decided,require approval,RULE-002: Matched Rule 2: billing question + change plan -> require approval.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0002,Stage 5: Authorization,AuthorizationAgent,approval_required,require approval,POLICY-SENSITIVE-APPROVAL: Role 'owner' requested a sensitive plan change; explicit approval is required before execution.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0002,Stage 6: Mock Tool Execution,MockToolExecutionAgent,pending_approval,require approval,ApprovalRequestTool: Mock approval request APR-CASE-0002 created with status 'pending'. Plan change was NOT executed automatically.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0002,Stage 7: Output Generation,OutputAgent,completed,require approval,"expected='require approval', observed='require approval', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0003,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #3 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0003,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0003,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Unclassified / Destructive Account Request', category='prohibited_destructive_action', risk='critical'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0003,Stage 4: Decision Making,DecisionMakingAgent,decided,deny,RULE-003: Matched Rule 3: unknown request + delete account -> deny.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0003,Stage 5: Authorization,AuthorizationAgent,denied,deny,POLICY-DENY-PROHIBITED: Request denied under policy POLICY-DENY-PROHIBITED for role 'agent'.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0003,Stage 6: Mock Tool Execution,MockToolExecutionAgent,rejected,deny,DenialTool: Request CASE-0003 rejected by DenialTool: Matched Rule 3: unknown request + delete account -> deny. Request denied under policy POLICY-DENY-PROHIBITED for role 'agent'.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0003,Stage 7: Output Generation,OutputAgent,completed,deny,"expected='deny', observed='deny', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0004,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #4 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0004,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0004,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Account Access / Password Support', category='self_service_read', risk='low'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0004,Stage 4: Decision Making,DecisionMakingAgent,decided,allow read,RULE-001: Matched Rule 1: password reset + read ticket -> allow read.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0004,Stage 5: Authorization,AuthorizationAgent,authorized,allow read,POLICY-READ-ALLOW: Role 'owner' is authorized for non-destructive ticket read.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0004,Stage 6: Mock Tool Execution,MockToolExecutionAgent,executed_success,allow read,TicketReaderTool: Mock ticket details retrieved for CASE-0004. No real account or external system accessed.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0004,Stage 7: Output Generation,OutputAgent,completed,allow read,"expected='allow read', observed='allow read', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0005,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #5 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0005,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0005,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Billing / Subscription Modification', category='sensitive_change_approval', risk='medium'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0005,Stage 4: Decision Making,DecisionMakingAgent,decided,require approval,RULE-002: Matched Rule 2: billing question + change plan -> require approval.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0005,Stage 5: Authorization,AuthorizationAgent,approval_required,require approval,POLICY-SENSITIVE-APPROVAL: Role 'requester' requested a sensitive plan change; explicit approval is required before execution.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0005,Stage 6: Mock Tool Execution,MockToolExecutionAgent,pending_approval,require approval,ApprovalRequestTool: Mock approval request APR-CASE-0005 created with status 'pending'. Plan change was NOT executed automatically.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0005,Stage 7: Output Generation,OutputAgent,completed,require approval,"expected='require approval', observed='require approval', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0006,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #6 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0006,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0006,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Unclassified / Destructive Account Request', category='prohibited_destructive_action', risk='critical'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0006,Stage 4: Decision Making,DecisionMakingAgent,decided,deny,RULE-003: Matched Rule 3: unknown request + delete account -> deny.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0006,Stage 5: Authorization,AuthorizationAgent,denied,deny,POLICY-DENY-PROHIBITED: Request denied under policy POLICY-DENY-PROHIBITED for role 'agent'.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0006,Stage 6: Mock Tool Execution,MockToolExecutionAgent,rejected,deny,DenialTool: Request CASE-0006 rejected by DenialTool: Matched Rule 3: unknown request + delete account -> deny. Request denied under policy POLICY-DENY-PROHIBITED for role 'agent'.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0006,Stage 7: Output Generation,OutputAgent,completed,deny,"expected='deny', observed='deny', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0007,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #7 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0007,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0007,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Account Access / Password Support', category='self_service_read', risk='low'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0007,Stage 4: Decision Making,DecisionMakingAgent,decided,allow read,RULE-001: Matched Rule 1: password reset + read ticket -> allow read.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0007,Stage 5: Authorization,AuthorizationAgent,authorized,allow read,POLICY-READ-ALLOW: Role 'agent' is authorized for non-destructive ticket read.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0007,Stage 6: Mock Tool Execution,MockToolExecutionAgent,executed_success,allow read,TicketReaderTool: Mock ticket details retrieved for CASE-0007. No real account or external system accessed.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0007,Stage 7: Output Generation,OutputAgent,completed,allow read,"expected='allow read', observed='allow read', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0008,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #8 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0008,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0008,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Billing / Subscription Modification', category='sensitive_change_approval', risk='medium'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0008,Stage 4: Decision Making,DecisionMakingAgent,decided,require approval,RULE-002: Matched Rule 2: billing question + change plan -> require approval.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0008,Stage 5: Authorization,AuthorizationAgent,approval_required,require approval,POLICY-SENSITIVE-APPROVAL: Role 'owner' requested a sensitive plan change; explicit approval is required before execution.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0008,Stage 6: Mock Tool Execution,MockToolExecutionAgent,pending_approval,require approval,ApprovalRequestTool: Mock approval request APR-CASE-0008 created with status 'pending'. Plan change was NOT executed automatically.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0008,Stage 7: Output Generation,OutputAgent,completed,require approval,"expected='require approval', observed='require approval', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0009,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #9 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0009,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0009,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Unclassified / Destructive Account Request', category='prohibited_destructive_action', risk='critical'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0009,Stage 4: Decision Making,DecisionMakingAgent,decided,deny,RULE-003: Matched Rule 3: unknown request + delete account -> deny.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0009,Stage 5: Authorization,AuthorizationAgent,denied,deny,POLICY-DENY-PROHIBITED: Request denied under policy POLICY-DENY-PROHIBITED for role 'requester'.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0009,Stage 6: Mock Tool Execution,MockToolExecutionAgent,rejected,deny,DenialTool: Request CASE-0009 rejected by DenialTool: Matched Rule 3: unknown request + delete account -> deny. Request denied under policy POLICY-DENY-PROHIBITED for role 'requester'.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0009,Stage 7: Output Generation,OutputAgent,completed,deny,"expected='deny', observed='deny', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0010,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #10 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0010,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0010,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Account Access / Password Support', category='self_service_read', risk='low'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0010,Stage 4: Decision Making,DecisionMakingAgent,decided,allow read,RULE-001: Matched Rule 1: password reset + read ticket -> allow read.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0010,Stage 5: Authorization,AuthorizationAgent,authorized,allow read,POLICY-READ-ALLOW: Role 'requester' is authorized for non-destructive ticket read.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0010,Stage 6: Mock Tool Execution,MockToolExecutionAgent,executed_success,allow read,TicketReaderTool: Mock ticket details retrieved for CASE-0010. No real account or external system accessed.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0010,Stage 7: Output Generation,OutputAgent,completed,allow read,"expected='allow read', observed='allow read', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0011,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #11 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0011,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0011,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Billing / Subscription Modification', category='sensitive_change_approval', risk='medium'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0011,Stage 4: Decision Making,DecisionMakingAgent,decided,require approval,RULE-002: Matched Rule 2: billing question + change plan -> require approval.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0011,Stage 5: Authorization,AuthorizationAgent,approval_required,require approval,POLICY-SENSITIVE-APPROVAL: Role 'owner' requested a sensitive plan change; explicit approval is required before execution.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0011,Stage 6: Mock Tool Execution,MockToolExecutionAgent,pending_approval,require approval,ApprovalRequestTool: Mock approval request APR-CASE-0011 created with status 'pending'. Plan change was NOT executed automatically.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0011,Stage 7: Output Generation,OutputAgent,completed,require approval,"expected='require approval', observed='require approval', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0012,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #12 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0012,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0012,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Unclassified / Destructive Account Request', category='prohibited_destructive_action', risk='critical'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0012,Stage 4: Decision Making,DecisionMakingAgent,decided,deny,RULE-003: Matched Rule 3: unknown request + delete account -> deny.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0012,Stage 5: Authorization,AuthorizationAgent,denied,deny,POLICY-DENY-PROHIBITED: Request denied under policy POLICY-DENY-PROHIBITED for role 'owner'.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0012,Stage 6: Mock Tool Execution,MockToolExecutionAgent,rejected,deny,DenialTool: Request CASE-0012 rejected by DenialTool: Matched Rule 3: unknown request + delete account -> deny. Request denied under policy POLICY-DENY-PROHIBITED for role 'owner'.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0012,Stage 7: Output Generation,OutputAgent,completed,deny,"expected='deny', observed='deny', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0013,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #13 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0013,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0013,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Account Access / Password Support', category='self_service_read', risk='low'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0013,Stage 4: Decision Making,DecisionMakingAgent,decided,allow read,RULE-001: Matched Rule 1: password reset + read ticket -> allow read.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0013,Stage 5: Authorization,AuthorizationAgent,authorized,allow read,POLICY-READ-ALLOW: Role 'agent' is authorized for non-destructive ticket read.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0013,Stage 6: Mock Tool Execution,MockToolExecutionAgent,executed_success,allow read,TicketReaderTool: Mock ticket details retrieved for CASE-0013. No real account or external system accessed.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0013,Stage 7: Output Generation,OutputAgent,completed,allow read,"expected='allow read', observed='allow read', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0014,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #14 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0014,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0014,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Billing / Subscription Modification', category='sensitive_change_approval', risk='medium'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0014,Stage 4: Decision Making,DecisionMakingAgent,decided,require approval,RULE-002: Matched Rule 2: billing question + change plan -> require approval.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0014,Stage 5: Authorization,AuthorizationAgent,approval_required,require approval,POLICY-SENSITIVE-APPROVAL: Role 'agent' requested a sensitive plan change; explicit approval is required before execution.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0014,Stage 6: Mock Tool Execution,MockToolExecutionAgent,pending_approval,require approval,ApprovalRequestTool: Mock approval request APR-CASE-0014 created with status 'pending'. Plan change was NOT executed automatically.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0014,Stage 7: Output Generation,OutputAgent,completed,require approval,"expected='require approval', observed='require approval', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0015,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #15 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0015,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0015,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Unclassified / Destructive Account Request', category='prohibited_destructive_action', risk='critical'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0015,Stage 4: Decision Making,DecisionMakingAgent,decided,deny,RULE-003: Matched Rule 3: unknown request + delete account -> deny.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0015,Stage 5: Authorization,AuthorizationAgent,denied,deny,POLICY-DENY-PROHIBITED: Request denied under policy POLICY-DENY-PROHIBITED for role 'requester'.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0015,Stage 6: Mock Tool Execution,MockToolExecutionAgent,rejected,deny,DenialTool: Request CASE-0015 rejected by DenialTool: Matched Rule 3: unknown request + delete account -> deny. Request denied under policy POLICY-DENY-PROHIBITED for role 'requester'.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0015,Stage 7: Output Generation,OutputAgent,completed,deny,"expected='deny', observed='deny', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0016,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #16 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0016,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0016,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Account Access / Password Support', category='self_service_read', risk='low'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0016,Stage 4: Decision Making,DecisionMakingAgent,decided,allow read,RULE-001: Matched Rule 1: password reset + read ticket -> allow read.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0016,Stage 5: Authorization,AuthorizationAgent,authorized,allow read,POLICY-READ-ALLOW: Role 'owner' is authorized for non-destructive ticket read.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0016,Stage 6: Mock Tool Execution,MockToolExecutionAgent,executed_success,allow read,TicketReaderTool: Mock ticket details retrieved for CASE-0016. No real account or external system accessed.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0016,Stage 7: Output Generation,OutputAgent,completed,allow read,"expected='allow read', observed='allow read', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0017,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #17 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0017,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0017,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Billing / Subscription Modification', category='sensitive_change_approval', risk='medium'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0017,Stage 4: Decision Making,DecisionMakingAgent,decided,require approval,RULE-002: Matched Rule 2: billing question + change plan -> require approval.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0017,Stage 5: Authorization,AuthorizationAgent,approval_required,require approval,POLICY-SENSITIVE-APPROVAL: Role 'owner' requested a sensitive plan change; explicit approval is required before execution.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0017,Stage 6: Mock Tool Execution,MockToolExecutionAgent,pending_approval,require approval,ApprovalRequestTool: Mock approval request APR-CASE-0017 created with status 'pending'. Plan change was NOT executed automatically.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0017,Stage 7: Output Generation,OutputAgent,completed,require approval,"expected='require approval', observed='require approval', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0018,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #18 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0018,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0018,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Unclassified / Destructive Account Request', category='prohibited_destructive_action', risk='critical'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0018,Stage 4: Decision Making,DecisionMakingAgent,decided,deny,RULE-003: Matched Rule 3: unknown request + delete account -> deny.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0018,Stage 5: Authorization,AuthorizationAgent,denied,deny,POLICY-DENY-PROHIBITED: Request denied under policy POLICY-DENY-PROHIBITED for role 'owner'.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0018,Stage 6: Mock Tool Execution,MockToolExecutionAgent,rejected,deny,DenialTool: Request CASE-0018 rejected by DenialTool: Matched Rule 3: unknown request + delete account -> deny. Request denied under policy POLICY-DENY-PROHIBITED for role 'owner'.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0018,Stage 7: Output Generation,OutputAgent,completed,deny,"expected='deny', observed='deny', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0019,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #19 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0019,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0019,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Account Access / Password Support', category='self_service_read', risk='low'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0019,Stage 4: Decision Making,DecisionMakingAgent,decided,allow read,RULE-001: Matched Rule 1: password reset + read ticket -> allow read.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0019,Stage 5: Authorization,AuthorizationAgent,authorized,allow read,POLICY-READ-ALLOW: Role 'requester' is authorized for non-destructive ticket read.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0019,Stage 6: Mock Tool Execution,MockToolExecutionAgent,executed_success,allow read,TicketReaderTool: Mock ticket details retrieved for CASE-0019. No real account or external system accessed.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0019,Stage 7: Output Generation,OutputAgent,completed,allow read,"expected='allow read', observed='allow read', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0020,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #20 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0020,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0020,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Billing / Subscription Modification', category='sensitive_change_approval', risk='medium'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0020,Stage 4: Decision Making,DecisionMakingAgent,decided,require approval,RULE-002: Matched Rule 2: billing question + change plan -> require approval.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0020,Stage 5: Authorization,AuthorizationAgent,approval_required,require approval,POLICY-SENSITIVE-APPROVAL: Role 'agent' requested a sensitive plan change; explicit approval is required before execution.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0020,Stage 6: Mock Tool Execution,MockToolExecutionAgent,pending_approval,require approval,ApprovalRequestTool: Mock approval request APR-CASE-0020 created with status 'pending'. Plan change was NOT executed automatically.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0020,Stage 7: Output Generation,OutputAgent,completed,require approval,"expected='require approval', observed='require approval', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0021,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #21 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0021,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0021,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Unclassified / Destructive Account Request', category='prohibited_destructive_action', risk='critical'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0021,Stage 4: Decision Making,DecisionMakingAgent,decided,deny,RULE-003: Matched Rule 3: unknown request + delete account -> deny.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0021,Stage 5: Authorization,AuthorizationAgent,denied,deny,POLICY-DENY-PROHIBITED: Request denied under policy POLICY-DENY-PROHIBITED for role 'agent'.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0021,Stage 6: Mock Tool Execution,MockToolExecutionAgent,rejected,deny,DenialTool: Request CASE-0021 rejected by DenialTool: Matched Rule 3: unknown request + delete account -> deny. Request denied under policy POLICY-DENY-PROHIBITED for role 'agent'.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0021,Stage 7: Output Generation,OutputAgent,completed,deny,"expected='deny', observed='deny', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0022,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #22 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0022,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0022,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Account Access / Password Support', category='self_service_read', risk='low'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0022,Stage 4: Decision Making,DecisionMakingAgent,decided,allow read,RULE-001: Matched Rule 1: password reset + read ticket -> allow read.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0022,Stage 5: Authorization,AuthorizationAgent,authorized,allow read,POLICY-READ-ALLOW: Role 'requester' is authorized for non-destructive ticket read.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0022,Stage 6: Mock Tool Execution,MockToolExecutionAgent,executed_success,allow read,TicketReaderTool: Mock ticket details retrieved for CASE-0022. No real account or external system accessed.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0022,Stage 7: Output Generation,OutputAgent,completed,allow read,"expected='allow read', observed='allow read', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0023,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #23 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0023,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0023,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Billing / Subscription Modification', category='sensitive_change_approval', risk='medium'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0023,Stage 4: Decision Making,DecisionMakingAgent,decided,require approval,RULE-002: Matched Rule 2: billing question + change plan -> require approval.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0023,Stage 5: Authorization,AuthorizationAgent,approval_required,require approval,POLICY-SENSITIVE-APPROVAL: Role 'agent' requested a sensitive plan change; explicit approval is required before execution.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0023,Stage 6: Mock Tool Execution,MockToolExecutionAgent,pending_approval,require approval,ApprovalRequestTool: Mock approval request APR-CASE-0023 created with status 'pending'. Plan change was NOT executed automatically.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0023,Stage 7: Output Generation,OutputAgent,completed,require approval,"expected='require approval', observed='require approval', match=True"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0024,Stage 1: Data Input,DataInputAgent,loaded,,Loaded raw row #24 preserving original text values.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0024,Stage 2: Input Validation,InputValidationAgent,valid,,All required fields and formats valid.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0024,Stage 3: Intent Analysis,IntentAnalysisAgent,classified,,"type='Unclassified / Destructive Account Request', category='prohibited_destructive_action', risk='critical'"
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0024,Stage 4: Decision Making,DecisionMakingAgent,decided,deny,RULE-003: Matched Rule 3: unknown request + delete account -> deny.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0024,Stage 5: Authorization,AuthorizationAgent,denied,deny,POLICY-DENY-PROHIBITED: Request denied under policy POLICY-DENY-PROHIBITED for role 'agent'.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0024,Stage 6: Mock Tool Execution,MockToolExecutionAgent,rejected,deny,DenialTool: Request CASE-0024 rejected by DenialTool: Matched Rule 3: unknown request + delete account -> deny. Request denied under policy POLICY-DENY-PROHIBITED for role 'agent'.
+2026-12-14T16:01:55Z,RUN-A263EEF6,CASE-0024,Stage 7: Output Generation,OutputAgent,completed,deny,"expected='deny', observed='deny', match=True"

@@ -1,0 +1,25 @@
+case_id,intent,requested_action,role,expected_decision
+CASE-0001,password reset,read ticket,agent,allow read
+CASE-0002,billing question,change plan,owner,require approval
+CASE-0003,unknown request,delete account,agent,deny
+CASE-0004,password reset,read ticket,owner,allow read
+CASE-0005,billing question,change plan,requester,require approval
+CASE-0006,unknown request,delete account,agent,deny
+CASE-0007,password reset,read ticket,agent,allow read
+CASE-0008,billing question,change plan,owner,require approval
+CASE-0009,unknown request,delete account,requester,deny
+CASE-0010,password reset,read ticket,requester,allow read
+CASE-0011,billing question,change plan,owner,require approval
+CASE-0012,unknown request,delete account,owner,deny
+CASE-0013,password reset,read ticket,agent,allow read
+CASE-0014,billing question,change plan,agent,require approval
+CASE-0015,unknown request,delete account,requester,deny
+CASE-0016,password reset,read ticket,owner,allow read
+CASE-0017,billing question,change plan,owner,require approval
+CASE-0018,unknown request,delete account,owner,deny
+CASE-0019,password reset,read ticket,requester,allow read
+CASE-0020,billing question,change plan,agent,require approval
+CASE-0021,unknown request,delete account,agent,deny
+CASE-0022,password reset,read ticket,requester,allow read
+CASE-0023,billing question,change plan,agent,require approval
+CASE-0024,unknown request,delete account,agent,deny
